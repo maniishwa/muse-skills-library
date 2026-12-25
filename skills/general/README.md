@@ -1,0 +1,58 @@
+# general
+
+54 skills.
+
+- [agent-wrapped](agent-wrapped/SKILL.md) — agent-wrapped
+- [assembly-and-delivery](assembly-and-delivery/SKILL.md) — Assembly and Delivery
+- [awesome-muse-ai-skills-catalog](awesome-muse-ai-skills-catalog/SKILL.md) — awesome-muse-ai-skills-catalog
+- [awesome-muse-skills-catalog](awesome-muse-skills-catalog/SKILL.md) — Awesome Muse Skills Catalog
+- [build-artifacts](build-artifacts/SKILL.md) — build-artifacts
+- [concurrent-branches](concurrent-branches/SKILL.md) — concurrent-branches
+- [coordinate_own_muses](coordinate_own_muses/SKILL.md) — Coordinate the User's Own Muses
+- [cross-surface-changes](cross-surface-changes/SKILL.md) — cross-surface-changes
+- [cut-the-curve](cut-the-curve/SKILL.md) — cut-the-curve
+- [defect-reports](defect-reports/SKILL.md) — defect-reports
+- [destructive-operations](destructive-operations/SKILL.md) — destructive-operations
+- [frost-sequence-camera-orbit](frost-sequence-camera-orbit/SKILL.md) — Frost Sequence Camera Orbit
+- [jedag-jedug](jedag-jedug/SKILL.md) — Jedag-Jedug Template — Beat-Synced TikTok Edit
+- [job_brief_first](job_brief_first/SKILL.md) — Brief a Job From Its Full Listing Before Asking to Apply
+- [keka_expense_drafts](keka_expense_drafts/SKILL.md) — Build Keka Expense Drafts Without Invented Rules
+- [lemo-opuscar](lemo-opuscar/SKILL.md) — lemo-opuscar
+- [media-use](media-use/SKILL.md) — media-use
+- [mediapipe-face-reframe](mediapipe-face-reframe/SKILL.md) — mediapipe-face-reframe
+- [model-adapters](model-adapters/SKILL.md) — Model Adapters
+- [muse-account-safety](muse-account-safety/SKILL.md) — Keamanan Akun Muse
+- [muse-anatomy-reveal](muse-anatomy-reveal/SKILL.md) — Bongkar Produk
+- [muse-google-veo-web](muse-google-veo-web/SKILL.md) — Muse Google Veo Web
+- [muse-openverse-media](muse-openverse-media/SKILL.md) — Cari Media Bebas Lisensi
+- [muse-opuscar-film](muse-opuscar-film/SKILL.md) — Film dari Kode
+- [muse-screenwriter](muse-screenwriter/SKILL.md) — Muse Screenwriter
+- [muse-sound-director](muse-sound-director/SKILL.md) — Muse Sound Director
+- [muse-visual-development](muse-visual-development/SKILL.md) — Muse Visual Development
+- [orbit-card](orbit-card/SKILL.md) — Orbit Card
+- [orbital](orbital/SKILL.md) — Orbital
+- [overseas_job_brief_first](overseas_job_brief_first/SKILL.md) — Brief an Overseas Job Before You Ask to Apply
+- [oversized-cursor](oversized-cursor/SKILL.md) — oversized-cursor
+- [registry-pinned-command](registry-pinned-command/SKILL.md) — Render
+- [release-management](release-management/SKILL.md) — Release Management
+- [saved_login_guard](saved_login_guard/SKILL.md) — Protect the Saved Login and Identity Documents
+- [seam-craft](seam-craft/SKILL.md) — seam-craft
+- [sibling-sweep](sibling-sweep/SKILL.md) — sibling-sweep
+- [slideshow](slideshow/SKILL.md) — slideshow
+- [socratic-tutor](socratic-tutor/SKILL.md) — Socratic
+- [store_operations_payout_verification](store_operations_payout_verification/SKILL.md) — Store Operations Payout and Feature Verification
+- [stream-capture](stream-capture/SKILL.md) — Stream Capture
+- [style-sampling](style-sampling/SKILL.md) — style-sampling
+- [trip_transport_india_rail_checks](trip_transport_india_rail_checks/SKILL.md) — India Rail Tatkal and Running Day Checks
+- [ugc_job_brief_first](ugc_job_brief_first/SKILL.md) — Report a UGC Job Only After Reading Its Brief
+- [verifying-external-behavior](verifying-external-behavior/SKILL.md) — verifying-external-behavior
+- [wgpu-shaders](wgpu-shaders/SKILL.md) — wgpu-shaders
+- [whisperx-word-timing](whisperx-word-timing/SKILL.md) — WhisperX Word Timing
+- [yt-audit](yt-audit/SKILL.md) — yt-audit
+- [yt-chapters](yt-chapters/SKILL.md) — yt-chapters
+- [yt-comment](yt-comment/SKILL.md) — yt-comment
+- [yt-package](yt-package/SKILL.md) — yt-package
+- [yt-plan](yt-plan/SKILL.md) — yt-plan
+- [yt-retention](yt-retention/SKILL.md) — yt-retention
+- [yt-seo](yt-seo/SKILL.md) — yt-seo
+- [yt-viral](yt-viral/SKILL.md) — yt-viral

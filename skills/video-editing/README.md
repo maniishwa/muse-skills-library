@@ -1,0 +1,62 @@
+# video-editing
+
+58 skills.
+
+- [asmr_video](asmr_video/SKILL.md) — ASMR Video (/asmr)
+- [auto-editor-tighten](auto-editor-tighten/SKILL.md) — auto-editor-tighten
+- [captions-overlay](captions-overlay/SKILL.md) — captions-overlay
+- [changelog-video](changelog-video/SKILL.md) — Changelog → Branded Video
+- [clipper-pipeline](clipper-pipeline/SKILL.md) — clipper-pipeline
+- [clipsai-highlights](clipsai-highlights/SKILL.md) — clipsai-highlights
+- [clipsospeed_countdown_clipping](clipsospeed_countdown_clipping/SKILL.md) — Make a Clipsospeed Top 5 Countdown Short
+- [color_pencil_video](color_pencil_video/SKILL.md) — Color Pencil Video (/color-pencil)
+- [color_pencil_video-muse-video-skills](color_pencil_video-muse-video-skills/SKILL.md) — Color Pencil Video (/color-pencil)
+- [daily_clipping_shorts](daily_clipping_shorts/SKILL.md) — Make the Daily Clipping Shorts
+- [diorama_video](diorama_video/SKILL.md) — Diorama Video (/diorama)
+- [directing-stickman-videos](directing-stickman-videos/SKILL.md) — directing-stickman-videos
+- [drama-shorts-story-judge](drama-shorts-story-judge/SKILL.md) — Drama Shorts Story Judge — Panduan Menilai & Menulis Cer
+- [drama-video-generate](drama-video-generate/SKILL.md) — Drama Video Generate
+- [editing-existing-footage](editing-existing-footage/SKILL.md) — Editing Existing Footage
+- [explainer-video](explainer-video/SKILL.md) — explainer-video
+- [ffmpeg-skill](ffmpeg-skill/SKILL.md) — ffmpeg-skill
+- [ffmpeg-skill-ffmpeg-skill](ffmpeg-skill-ffmpeg-skill/SKILL.md) — ffmpeg-skill
+- [hidup_video](hidup_video/SKILL.md) — Living World Video (/hidup)
+- [hook-craft](hook-craft/SKILL.md) — Hook Craft — First-3-Seconds Mastery
+- [ig-reels](ig-reels/SKILL.md) — ig-reels
+- [islamic-story-shorts](islamic-story-shorts/SKILL.md) — Islamic Story Shorts — Production Skill
+- [miniature_cooking_video](miniature_cooking_video/SKILL.md) — Miniature Cooking Video (/mini-cooking)
+- [muse-cartoon-shorts](muse-cartoon-shorts/SKILL.md) — Cartoon Shorts
+- [muse-ffmpeg-editing](muse-ffmpeg-editing/SKILL.md) — Olah Video dan Audio
+- [muse-film-editor](muse-film-editor/SKILL.md) — Muse Film Editor
+- [muse-video-2](muse-video-2/SKILL.md) — Muse Video 2
+- [muse-video-clipper](muse-video-clipper/SKILL.md) — Video Clipper
+- [muse-video-prompt-skill](muse-video-prompt-skill/SKILL.md) — Muse Video Studio — 内置视频实战工作流
+- [muse-video-prompts](muse-video-prompts/SKILL.md) — Prompt Video
+- [muse-video-studio-suite](muse-video-studio-suite/SKILL.md) — Muse Video Studio Suite — Unified 6-in-1 AI Video Production Skill
+- [onthel_video](onthel_video/SKILL.md) — Onthel-Life-Style 3D Video (/onthel)
+- [photo-editor](photo-editor/SKILL.md) — # Overview
+- [reference-style-video-editor](reference-style-video-editor/SKILL.md) — Reference Style Video Editor
+- [reverse-any-video](reverse-any-video/SKILL.md) — reverse-any-video
+- [roblox_video](roblox_video/SKILL.md) — Roblox-Style 3D Video (/roblox)
+- [screenshot_evidence_video](screenshot_evidence_video/SKILL.md) — Gather Screenshot Evidence, Hand Over Whole Images and Edit a Personal Photo
+- [stick-figure-video](stick-figure-video/SKILL.md) — stick-figure-video
+- [stickman-video-director](stickman-video-director/SKILL.md) — stickman-video-director
+- [stickman_video](stickman_video/SKILL.md) — Stickman Video (/stickman)
+- [stickman_video-muse-video-skills](stickman_video-muse-video-skills/SKILL.md) — Stickman Video (/stickman)
+- [storybook_2d_flat_video](storybook_2d_flat_video/SKILL.md) — Storybook 2D Flat Video (/storybook)
+- [storybook_2d_flat_video-muse-video-skills](storybook_2d_flat_video-muse-video-skills/SKILL.md) — Storybook 2D Flat Video (/storybook)
+- [tilt_shift_video](tilt_shift_video/SKILL.md) — Tilt-Shift Video (/tilt-shift)
+- [tiny_builds_video](tiny_builds_video/SKILL.md) — Tiny Builds Video (/tinybuild)
+- [vicetop5_daily_shorts](vicetop5_daily_shorts/SKILL.md) — Make Four Daily ViceTop5 GTA Shorts
+- [video-judge](video-judge/SKILL.md) — Video Judge — QC/QA for the trivia channel + an affiliate channel
+- [video-production](video-production/SKILL.md) — Video Production
+- [video-prompt-craft](video-prompt-craft/SKILL.md) — Video Prompt Craft
+- [video-qa](video-qa/SKILL.md) — Video QA
+- [video_build_and_finish](video_build_and_finish/SKILL.md) — Build and Finish a Video with One Locked Style
+- [video_finishing_checklist](video_finishing_checklist/SKILL.md) — Video Finishing and Publish Verification
+- [video_presenter_replacement](video_presenter_replacement/SKILL.md) — Video Presenter Replacement (Ganti Presenter Video)
+- [video_scene_build_rules](video_scene_build_rules/SKILL.md) — Build a Video with One Style and One Unique Visual per Beat
+- [videoediting](videoediting/SKILL.md) — videoediting
+- [youtube-thumbnail-generator](youtube-thumbnail-generator/SKILL.md) — YouTube Thumbnail Generator Skill
+- [yt-edit](yt-edit/SKILL.md) — yt-edit
+- [yt-shorts](yt-shorts/SKILL.md) — yt-shorts

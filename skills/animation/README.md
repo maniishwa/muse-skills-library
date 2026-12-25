@@ -1,0 +1,78 @@
+# animation
+
+74 skills.
+
+- [anim-breakdown](anim-breakdown/SKILL.md) — Animation Skill: /breakdown (adapted)
+- [anim-dan-koe](anim-dan-koe/SKILL.md) — Animation Skill: /dan-koe (adapted)
+- [anim-graph](anim-graph/SKILL.md) — Animation Skill: /graph (adapted)
+- [anim-map-route](anim-map-route/SKILL.md) — Animation Skill: /map-route (adapted)
+- [anim-minimalistic-graphics](anim-minimalistic-graphics/SKILL.md) — Animation Skill: /minimalistic-graphics (adapted)
+- [anim-stick-figure](anim-stick-figure/SKILL.md) — Animation Skill: /stick-figure (adapted)
+- [anim-zach-d-films](anim-zach-d-films/SKILL.md) — Animation Skill: /zach-d-films (adapted)
+- [animation-styles-10](animation-styles-10/SKILL.md) — Animation Styles ×10 — Local Style Recipes for your mascot
+- [character-consistency](character-consistency/SKILL.md) — Character Consistency
+- [character-designer](character-designer/SKILL.md) — # Overview
+- [chase-animate](chase-animate/SKILL.md) — chase-animate
+- [cinematic-direction](cinematic-direction/SKILL.md) — Cinematic Direction
+- [claude-animation-base](claude-animation-base/SKILL.md) — claude-animation-base
+- [gsap-core](gsap-core/SKILL.md) — GSAP
+- [gsap-frameworks](gsap-frameworks/SKILL.md) — GSAP with Vue, Svelte, and Other Frameworks
+- [gsap-motion](gsap-motion/SKILL.md) — gsap-motion
+- [gsap-performance](gsap-performance/SKILL.md) — GSAP Performance
+- [gsap-plugins](gsap-plugins/SKILL.md) — GSAP Plugins
+- [gsap-react](gsap-react/SKILL.md) — GSAP with React
+- [gsap-scrolltrigger](gsap-scrolltrigger/SKILL.md) — GSAP ScrollTrigger
+- [gsap-timeline](gsap-timeline/SKILL.md) — GSAP Timeline
+- [gsap-utils](gsap-utils/SKILL.md) — gsap.utils
+- [hyperframes](hyperframes/SKILL.md) — hyperframes
+- [hyperframes-cli](hyperframes-cli/SKILL.md) — hyperframes-cli
+- [hyperframes-motion](hyperframes-motion/SKILL.md) — HyperFrames Motion — Hybrid Pipeline
+- [hyperframes-registry](hyperframes-registry/SKILL.md) — hyperframes-registry
+- [manim](manim/SKILL.md) — manim
+- [manim-composer](manim-composer/SKILL.md) — manim-composer
+- [manimce-best-practices](manimce-best-practices/SKILL.md) — # How to use
+- [manimgl-best-practices](manimgl-best-practices/SKILL.md) — manimgl-best-practices
+- [motion-canvas](motion-canvas/SKILL.md) — motion-canvas
+- [motion-design](motion-design/SKILL.md) — motion-design
+- [motion-designer](motion-designer/SKILL.md) — # Overview
+- [motion-doctrine](motion-doctrine/SKILL.md) — motion-doctrine
+- [motion-graphics-master-skill](motion-graphics-master-skill/SKILL.md) — motion-graphics-master-skill
+- [motion-prompt](motion-prompt/SKILL.md) — motion-prompt
+- [motion_graphics_video](motion_graphics_video/SKILL.md) — Motion Graphics Video (/motion)
+- [motion_graphics_video-muse-video-skills](motion_graphics_video-muse-video-skills/SKILL.md) — Motion Graphics Video (/motion)
+- [muse-animated-shorts](muse-animated-shorts/SKILL.md) — muse-animated-shorts
+- [muse-animation-director](muse-animation-director/SKILL.md) — Muse Animation Director
+- [muse-animator](muse-animator/SKILL.md) — Muse Animator
+- [muse-blender-3d](muse-blender-3d/SKILL.md) — Animasi 3D Blender
+- [muse-character-consistency](muse-character-consistency/SKILL.md) — Konsistensi Karakter Video
+- [muse-lottie-animation](muse-lottie-animation/SKILL.md) — Animasi Lottie
+- [muse-motion-design](muse-motion-design/SKILL.md) — Desain Gerak
+- [muse-motion-graphic](muse-motion-graphic/SKILL.md) — Motion Graphic
+- [muse-motion-graphics-skill-editing](muse-motion-graphics-skill-editing/SKILL.md) — Muse Motion
+- [muse-remotion](muse-remotion/SKILL.md) — Video dari Kode
+- [muse-threejs-3d](muse-threejs-3d/SKILL.md) — Adegan 3D Web
+- [muse-web-animation](muse-web-animation/SKILL.md) — Animasi Web
+- [remotion](remotion/SKILL.md) — Remotion — programmatic video
+- [remotion-animation-skills](remotion-animation-skills/SKILL.md) — remotion-animation-skills
+- [remotion-best-practices](remotion-best-practices/SKILL.md) — # Preserve user changes
+- [remotion-best-practices-video-skills](remotion-best-practices-video-skills/SKILL.md) — remotion-best-practices-video-skills
+- [remotion-captions](remotion-captions/SKILL.md) — # Generating captions
+- [remotion-create](remotion-create/SKILL.md) — # Scaffold a project
+- [remotion-docs](remotion-docs/SKILL.md) — # Searching the docs
+- [remotion-elements](remotion-elements/SKILL.md) — Elements
+- [remotion-interactivity](remotion-interactivity/SKILL.md) — remotion-interactivity
+- [remotion-license](remotion-license/SKILL.md) — Remotion License
+- [remotion-maps](remotion-maps/SKILL.md) — Remotion Maps
+- [remotion-markup](remotion-markup/SKILL.md) — # Preserve user changes
+- [remotion-motion-graphics](remotion-motion-graphics/SKILL.md) — remotion-motion-graphics
+- [remotion-multimedia](remotion-multimedia/SKILL.md) — # Getting audio duration
+- [remotion-render](remotion-render/SKILL.md) — # General rendering strategy
+- [remotion-saas](remotion-saas/SKILL.md) — # Choosing a template or a framework
+- [remotion-studio](remotion-studio/SKILL.md) — remotion-studio
+- [remotion-to-hyperframes](remotion-to-hyperframes/SKILL.md) — remotion-to-hyperframes
+- [remotion-upgrade](remotion-upgrade/SKILL.md) — Upgrade Remotion
+- [stage-type-motion](stage-type-motion/SKILL.md) — stage-type-motion
+- [stickman-story-remotion](stickman-story-remotion/SKILL.md) — st
+- [storymotion](storymotion/SKILL.md) — storymotion
+- [threejs](threejs/SKILL.md) — threejs
+- [what-if-animation](what-if-animation/SKILL.md) — what-if-animation
